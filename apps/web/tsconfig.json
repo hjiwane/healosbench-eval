@@ -1,8 +1,10 @@
 {
-  "extends": "@test-evals/config/tsconfig",
+  "extends": "../../packages/config/tsconfig.base.json",
   "compilerOptions": {
     "jsx": "preserve",
-    "paths": { "@/*": ["./src/*"] }
+    "paths": {
+      "@/*": ["./src/*"]
+    }
   },
   "include": ["src", "next.config.ts"],
   "exclude": ["node_modules"]
