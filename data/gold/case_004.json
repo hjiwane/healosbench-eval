@@ -1,0 +1,16 @@
+{
+  "chief_complaint": "Sore throat and fever for 3 days with painful swallowing",
+  "vitals": { "bp": "118/76", "hr": 92, "temp_f": 101.4, "spo2": 98 },
+  "medications": [
+    { "name": "amoxicillin", "dose": "500mg", "frequency": "TID", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Streptococcal pharyngitis", "icd10": "J02.0" }
+  ],
+  "plan": [
+    "Amoxicillin 500mg three times daily for 10 days",
+    "Take with food",
+    "Return if no improvement in 2 weeks or if rash or breathing difficulty develops"
+  ],
+  "follow_up": { "interval_days": 14, "reason": "Reassessment if not improving" }
+}

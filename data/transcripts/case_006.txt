@@ -1,0 +1,4 @@
+Doctor: Hi, what's the reason for your visit?
+Patient: My knee has been hurting for months. It's especially bad going down stairs. I'm 58 and I've been pretty active my whole life.
+Doctor: Blood pressure 122/78, heart rate 70, temperature 98.5 Fahrenheit, O2 sat 99%.
+Doctor: X-ray shows moderate osteoarthritis in the right knee. I'd recommend you start naproxen 500mg twice daily with food and a topical diclofenac gel applied to the knee twice daily. Also please start a physical therapy referral. I'd like to see you back in 6 weeks to see how things are going.

@@ -1,0 +1,4 @@
+Doctor: Good afternoon. What can I do for you today?
+Patient: My asthma has been really bad lately. I've been using my rescue inhaler like 6 times a day and I'm waking up at night coughing.
+Doctor: Vitals: BP 116/72, heart rate 88, temp 98.1, O2 sat 93%.
+Doctor: Your asthma is not well controlled — this is moderate persistent asthma. I'm going to add a fluticasone-salmeterol 250/50 inhaler, two puffs twice daily. Continue your albuterol inhaler as needed but if you're needing it more than twice a day, call us. I'm also prescribing a 5-day prednisone burst: 40mg once daily for 5 days. Please see me again in 2 weeks.

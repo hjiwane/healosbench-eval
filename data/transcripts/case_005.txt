@@ -1,0 +1,4 @@
+Doctor: Hello, what brings you in today?
+Patient: I've been having trouble breathing for the past two days. It's worse when I lie down and when I exert myself. I also noticed my ankles are really swollen.
+Doctor: Vitals: blood pressure 145/88, HR 88 beats per minute, temp 98.4, sats 91% on room air.
+Doctor: I'm concerned about congestive heart failure exacerbation. I'm going to give you furosemide 40mg intravenously right now, and I want you to start taking carvedilol 6.25mg twice daily by mouth. We'll do a chest X-ray and BNP level. I want to see you back in one week to reassess fluid status.

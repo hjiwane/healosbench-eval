@@ -1,0 +1,17 @@
+{
+  "chief_complaint": "Knee pain for months, worse going down stairs",
+  "vitals": { "bp": "122/78", "hr": 70, "temp_f": 98.5, "spo2": 99 },
+  "medications": [
+    { "name": "naproxen", "dose": "500mg", "frequency": "BID", "route": "PO" },
+    { "name": "diclofenac gel", "dose": null, "frequency": "BID", "route": "topical" }
+  ],
+  "diagnoses": [
+    { "description": "Osteoarthritis of right knee, moderate", "icd10": "M17.11" }
+  ],
+  "plan": [
+    "Naproxen 500mg twice daily with food",
+    "Diclofenac gel applied to knee twice daily",
+    "Physical therapy referral"
+  ],
+  "follow_up": { "interval_days": 42, "reason": "Reassessment of knee pain" }
+}

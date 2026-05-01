@@ -1,0 +1,19 @@
+{
+  "chief_complaint": "Lower back pain radiating down right leg to foot for 2 weeks after lifting injury",
+  "vitals": { "bp": "130/80", "hr": 74, "temp_f": 98.7, "spo2": 100 },
+  "medications": [
+    { "name": "cyclobenzaprine", "dose": "5mg", "frequency": "TID", "route": "PO" },
+    { "name": "naproxen", "dose": "500mg", "frequency": "BID", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "L4-L5 disc herniation with right sciatica", "icd10": "M51.16" }
+  ],
+  "plan": [
+    "Cyclobenzaprine 5mg three times daily as needed",
+    "Naproxen 500mg twice daily with food",
+    "MRI of lumbar spine",
+    "Physical therapy referral",
+    "Avoid heavy lifting"
+  ],
+  "follow_up": { "interval_days": 21, "reason": "MRI review and reassessment" }
+}

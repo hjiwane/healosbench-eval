@@ -1,0 +1,27 @@
+{
+  "name": "server",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist",
+    "start": "bun src/index.ts",
+    "test": "bun test src/__tests__",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@test-evals/db": "workspace:*",
+    "@test-evals/env": "workspace:*",
+    "@test-evals/llm": "workspace:*",
+    "@test-evals/shared": "workspace:*",
+    "hono": "^4.7.11",
+    "uuid": "^11.1.0",
+    "@hono/zod-validator": "^0.7.2",
+    "zod": "catalog:",
+    "dotenv": "catalog:",
+    "drizzle-orm": "^0.44.2"
+  },
+  "devDependencies": {
+    "@types/uuid": "^10.0.0"
+  }
+}

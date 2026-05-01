@@ -1,0 +1,4 @@
+Doctor: Good morning. How can I help you?
+Patient: I've been really anxious lately. Can't sleep, heart racing, worrying about everything. It's been going on for about 3 months.
+Doctor: BP 128/82, HR 96, temperature 98.3, O2 sat 99%.
+Doctor: Based on your symptoms you have generalized anxiety disorder. I'd like to start you on sertraline 50mg once daily by mouth. It takes a few weeks to start working, so please be patient. I'm also referring you to a therapist for cognitive behavioral therapy. Please come back in 4 weeks.

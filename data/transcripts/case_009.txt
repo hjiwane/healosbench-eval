@@ -1,0 +1,4 @@
+Doctor: Hello, what's going on?
+Patient: I've had lower back pain for 2 weeks. I was lifting boxes at work and heard a pop. It's sharp pain in my lower back that goes down my right leg to my foot.
+Doctor: BP 130/80, pulse 74, temperature 98.7, O2 sats 100%.
+Doctor: This sounds like L4-L5 disc herniation with right-sided sciatica. I'm prescribing cyclobenzaprine 5mg three times daily by mouth as needed and naproxen 500mg twice daily with food. Order an MRI of lumbar spine. Physical therapy referral. Avoid heavy lifting. Come back in 3 weeks to review the MRI and see if you're improving.

@@ -1,0 +1,4 @@
+Doctor: Hi, what brings you in?
+Patient: I have a terrible cough that's been going on for 10 days. Started as a cold but now I have yellow-green mucus and my chest feels tight.
+Doctor: Temperature 100.9 Fahrenheit, blood pressure 120/76, heart rate 84, oxygen saturation 96%.
+Doctor: Sounds like acute bronchitis, possibly bacterial superinfection given the colored sputum. I'll prescribe azithromycin 500mg on the first day then 250mg once daily for 4 more days. Also get guaifenesin 600mg extended release twice daily for the cough. If you're not better in 5 days or you develop worsening shortness of breath, come in sooner. Otherwise follow up in 2 weeks.

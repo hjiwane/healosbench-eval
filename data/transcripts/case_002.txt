@@ -1,0 +1,4 @@
+Doctor: Hello Mr. Park, you're here for your diabetes follow-up?
+Patient: Yes, my blood sugars have been running high all month and my right foot has been numb for two weeks.
+Doctor: Vitals today: BP 132/84, heart rate 82, temp 98.2 Fahrenheit, O2 sat 97%.
+Doctor: Your A1C came back at 8.4, which is higher than our target. I'm going to increase your metformin to 1000mg twice daily. I'm also adding gabapentin 300mg three times a day by mouth for the neuropathy. No follow-up appointment needed at this time — please call us if things worsen.

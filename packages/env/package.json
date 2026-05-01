@@ -1,0 +1,16 @@
+{
+  "name": "@test-evals/env",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^4.1.13",
+    "dotenv": "^17.2.2"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "chief_complaint": "High blood sugars and right foot numbness",
+  "vitals": { "bp": "132/84", "hr": 82, "temp_f": 98.2, "spo2": 97 },
+  "medications": [
+    { "name": "metformin", "dose": "1000mg", "frequency": "BID", "route": null },
+    { "name": "gabapentin", "dose": "300mg", "frequency": "TID", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Type 2 diabetes mellitus, uncontrolled", "icd10": "E11.65" },
+    { "description": "Diabetic peripheral neuropathy", "icd10": "E11.40" }
+  ],
+  "plan": [
+    "Increase metformin to 1000mg twice daily",
+    "Start gabapentin 300mg three times daily for neuropathy",
+    "Patient to call if symptoms worsen"
+  ],
+  "follow_up": { "interval_days": null, "reason": null }
+}

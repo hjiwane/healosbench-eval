@@ -1,0 +1,4 @@
+Doctor: Good afternoon. What's going on today?
+Patient: I woke up with severe chest pain that radiates to my left arm and jaw. It's been going on for about 45 minutes and I'm very sweaty.
+Doctor: This sounds serious. BP is 160/100, HR 110, temp 98.8, O2 sat 94%.
+Doctor: We're treating this as an acute MI until proven otherwise. I'm giving you aspirin 325mg to chew right now, and we're setting up IV nitroglycerin. I'm ordering an immediate 12-lead ECG and serial troponins. We're admitting you to the cardiac unit. Cardiology will follow up with you in the hospital.

@@ -1,0 +1,19 @@
+{
+  "chief_complaint": "Dyspnea for 2 days, worse when lying down and with exertion, with ankle swelling",
+  "vitals": { "bp": "145/88", "hr": 88, "temp_f": 98.4, "spo2": 91 },
+  "medications": [
+    { "name": "furosemide", "dose": "40mg", "frequency": null, "route": "IV" },
+    { "name": "carvedilol", "dose": "6.25mg", "frequency": "BID", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Congestive heart failure exacerbation", "icd10": "I50.9" }
+  ],
+  "plan": [
+    "Furosemide 40mg IV now",
+    "Start carvedilol 6.25mg twice daily",
+    "Chest X-ray",
+    "BNP level",
+    "Reassess fluid status in one week"
+  ],
+  "follow_up": { "interval_days": 7, "reason": "Reassess fluid status" }
+}

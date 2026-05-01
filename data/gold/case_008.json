@@ -1,0 +1,17 @@
+{
+  "chief_complaint": "Productive cough with yellow-green sputum and chest tightness for 10 days",
+  "vitals": { "bp": "120/76", "hr": 84, "temp_f": 100.9, "spo2": 96 },
+  "medications": [
+    { "name": "azithromycin", "dose": "500mg", "frequency": "QD", "route": "PO" },
+    { "name": "guaifenesin", "dose": "600mg", "frequency": "BID", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Acute bronchitis with bacterial superinfection", "icd10": "J20.9" }
+  ],
+  "plan": [
+    "Azithromycin 500mg day 1 then 250mg daily for 4 days",
+    "Guaifenesin 600mg extended release twice daily",
+    "Return sooner if worsening dyspnea or no improvement in 5 days"
+  ],
+  "follow_up": { "interval_days": 14, "reason": "Reassessment if not improving" }
+}

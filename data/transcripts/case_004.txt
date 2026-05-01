@@ -1,0 +1,4 @@
+Doctor: Hi there. What are your symptoms today?
+Patient: I've had a sore throat and fever for 3 days. My throat is killing me and it hurts to swallow.
+Doctor: Let me check you over. BP 118/76, heart rate 92, temp 101.4 Fahrenheit, oxygen sat 98%. I can see some white patches on your tonsils.
+Doctor: Rapid strep test is positive. You have streptococcal pharyngitis. I'll prescribe amoxicillin 500mg three times a day for 10 days. Take it with food. Come back in 2 weeks if you're not improving or sooner if you develop a rash or difficulty breathing.

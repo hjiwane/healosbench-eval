@@ -1,0 +1,18 @@
+{
+  "chief_complaint": "Headaches and dizziness for the past week",
+  "vitals": { "bp": "148/92", "hr": 78, "temp_f": 98.6, "spo2": 99 },
+  "medications": [
+    { "name": "lisinopril", "dose": "10mg", "frequency": "QD", "route": "PO" },
+    { "name": "ibuprofen", "dose": "400mg", "frequency": "PRN", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Hypertension", "icd10": "I10" },
+    { "description": "Tension-type headache", "icd10": null }
+  ],
+  "plan": [
+    "Start lisinopril 10mg daily for hypertension",
+    "Ibuprofen 400mg as needed for headaches",
+    "Blood pressure recheck in 30 days"
+  ],
+  "follow_up": { "interval_days": 30, "reason": "Blood pressure recheck" }
+}

@@ -1,0 +1,19 @@
+{
+  "chief_complaint": "Poorly controlled asthma with frequent rescue inhaler use and nocturnal cough",
+  "vitals": { "bp": "116/72", "hr": 88, "temp_f": 98.1, "spo2": 93 },
+  "medications": [
+    { "name": "fluticasone-salmeterol", "dose": "250/50mcg", "frequency": "BID", "route": "inhaled" },
+    { "name": "albuterol", "dose": null, "frequency": "PRN", "route": "inhaled" },
+    { "name": "prednisone", "dose": "40mg", "frequency": "QD", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Moderate persistent asthma, not well controlled", "icd10": "J45.40" }
+  ],
+  "plan": [
+    "Add fluticasone-salmeterol 250/50 inhaler two puffs twice daily",
+    "Continue albuterol as needed",
+    "Call if albuterol needed more than twice daily",
+    "Prednisone 40mg daily for 5 days"
+  ],
+  "follow_up": { "interval_days": 14, "reason": "Asthma control reassessment" }
+}

@@ -1,0 +1,4 @@
+Doctor: Good morning, Mrs. Patel. What brings you in today?
+Patient: I've been having really bad headaches for the past week, and some dizziness when I stand up.
+Doctor: Let me check your vitals. Blood pressure is 148/92, heart rate 78, temperature 98.6, oxygen saturation 99%.
+Doctor: Based on what I'm seeing, I'm going to diagnose you with hypertension and tension-type headaches. I'll prescribe lisinopril 10mg once daily by mouth and ibuprofen 400mg as needed by mouth for the headaches. Please come back in 30 days so we can recheck your blood pressure and see how you're doing.

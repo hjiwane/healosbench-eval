@@ -1,0 +1,19 @@
+{
+  "chief_complaint": "Severe chest pain radiating to left arm and jaw with diaphoresis for 45 minutes",
+  "vitals": { "bp": "160/100", "hr": 110, "temp_f": 98.8, "spo2": 94 },
+  "medications": [
+    { "name": "aspirin", "dose": "325mg", "frequency": null, "route": "PO" },
+    { "name": "nitroglycerin", "dose": null, "frequency": null, "route": "IV" }
+  ],
+  "diagnoses": [
+    { "description": "Acute myocardial infarction (suspected)", "icd10": null }
+  ],
+  "plan": [
+    "Aspirin 325mg chew stat",
+    "IV nitroglycerin",
+    "12-lead ECG immediately",
+    "Serial troponins",
+    "Admit to cardiac unit"
+  ],
+  "follow_up": { "interval_days": null, "reason": "Cardiology inpatient follow-up" }
+}

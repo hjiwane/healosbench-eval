@@ -1,0 +1,15 @@
+{
+  "chief_complaint": "Anxiety, insomnia, palpitations, and excessive worry for 3 months",
+  "vitals": { "bp": "128/82", "hr": 96, "temp_f": 98.3, "spo2": 99 },
+  "medications": [
+    { "name": "sertraline", "dose": "50mg", "frequency": "QD", "route": "PO" }
+  ],
+  "diagnoses": [
+    { "description": "Generalized anxiety disorder", "icd10": "F41.1" }
+  ],
+  "plan": [
+    "Start sertraline 50mg once daily",
+    "Referral to therapist for cognitive behavioral therapy"
+  ],
+  "follow_up": { "interval_days": 28, "reason": "Medication response assessment" }
+}
